@@ -1,0 +1,102 @@
+================================================================================
+NOVAMART ETL PIPELINE - SQL BUSINESS & VALIDATION QUERY RESULTS
+================================================================================
+
+--- Q1_total_orders_and_net_sales_latest_run (0 row(s)) ---
+(0 rows returned)
+
+--- Q2_daily_net_sales (7 row(s)) ---
+order_date  order_count  units_sold  daily_net_sales
+2026-12-18           10          25         66568.60
+2026-12-19            9          18         29833.40
+2026-12-20            9          20         20171.65
+2026-12-21            9          18         33783.10
+2026-12-22            8          17         24444.15
+2026-12-23            7          15         20670.75
+2026-12-24            7          15         15858.15
+
+--- Q3_sales_by_store_and_region (30 row(s)) ---
+region store_id          store_name      city  order_count  total_net_sales
+  West   STR007        Andheri West    Mumbai            3         29114.10
+ South   STR006     Whitefield Mall Bengaluru            3         28626.15
+ South   STR005     Koramangala Hub Bengaluru            2         28274.10
+ South   STR013    Gachibowli Store Hyderabad            2         12429.45
+  West   STR010          Powai Mart    Mumbai            2          9305.25
+ South   STR011         Hitech City Hyderabad            2          8603.90
+  West   STR027     Navrangpura Hub Ahmedabad            2          7689.30
+ North   STR016      Rohini Express     Delhi            2          7226.30
+ South   STR028        Lulu Express     Kochi            1          6396.00
+  West   STR008        Bandra Plaza    Mumbai            2          6301.05
+ North   STR015          Saket Mall     Delhi            2          6045.65
+ North   STR025      Vaishali Store    Jaipur            2          5664.60
+ South   STR012       Banjara Hills Hyderabad            2          5601.15
+  West   STR026          SG Highway Ahmedabad            2          5394.60
+ South   STR004 Indiranagar Express Bengaluru            2          5248.10
+  West   STR009       Thane Central    Mumbai            2          4533.05
+Online   STR001    NovaMart Website Bengaluru            2          4395.00
+Online   STR002 NovaMart Mobile App Bengaluru            2          3867.30
+ North   STR030     Noida Sector 18     Delhi            1          3598.00
+ South   STR018       Velachery Hub   Chennai            2          3480.30
+  East   STR023     Salt Lake Store   Kolkata            2          2745.00
+  West   STR020     Hinjewadi Plaza      Pune            2          2658.75
+ South   STR003    MG Road Flagship Bengaluru            2          2577.25
+  West   STR021        Kothrud Mart      Pune            2          2426.40
+ North   STR024       Malviya Nagar    Jaipur            2          2407.10
+  West   STR029         Vijay Nagar    Indore            1          2089.05
+ North   STR014     Connaught Place     Delhi            2          1583.05
+ South   STR017       T Nagar Store   Chennai            2          1230.55
+  East   STR022         Park Street   Kolkata            2          1167.15
+ South   STR019          OMR Retail   Chennai            2           652.15
+
+--- Q4_sales_by_product_category (8 row(s)) ---
+      category  order_count  total_units  category_net_sales
+   Electronics           11           27            87259.40
+Home & Kitchen           12           26            38378.30
+      Footwear            4            8            22702.55
+        Sports            6           14            20131.80
+       Apparel            6           11            14334.85
+   Accessories            4            8            11542.35
+       Grocery           10           19             9364.65
+        Beauty            6           15             7615.90
+
+--- Q5_top_5_products_by_net_sales (5 row(s)) ---
+product_id       product_name       category  total_units  product_net_sales
+   PROD005   Portable SSD 1TB    Electronics            8           51992.00
+   PROD016 Mixer Grinder 750W Home & Kitchen            5           17200.35
+   PROD004 Smart Fitness Band    Electronics            5           13795.40
+   PROD009      Running Shoes       Footwear            4           12206.30
+   PROD028   Badminton Racket         Sports            7           10713.30
+
+--- Q6_orders_missing_master_references (0 row(s)) ---
+(0 rows returned)
+
+--- Q7_duplicate_order_ids (0 row(s)) ---
+(0 rows returned)
+
+--- Q8_rejected_count_by_reason (11 row(s)) ---
+                   rejection_reason  rejected_count
+                   INVALID_QUANTITY               6
+                 UNKNOWN_PRODUCT_ID               4
+                 INVALID_ORDER_DATE               4
+INACTIVE_PRODUCT_FLAGGED_FOR_REVIEW               4
+                   UNKNOWN_STORE_ID               2
+                UNKNOWN_CUSTOMER_ID               2
+                   MISSING_ORDER_ID               2
+                 INVALID_UNIT_PRICE               2
+                   INVALID_DISCOUNT               2
+                 DUPLICATE_ORDER_ID               2
+             DISCOUNT_EXCEEDS_GROSS               2
+
+--- Q9_pipeline_runs_by_status (2 row(s)) ---
+     run_status  run_count  avg_duration_sec
+partial_success          3             0.177
+         failed          3             0.047
+
+--- Q10_source_valid_rejected_loaded_comparison (6 row(s)) ---
+                                       run_id         batch_name      run_status  source_row_count  valid_row_count  rejected_row_count  loaded_row_count  skipped_row_count  checked_total  source_diff  load_diff                                                                                                                                                                                                       error_details
+          RUN_BATCH_01_20261224_061858_68342B           BATCH_01 partial_success                50               37                  13                37                  0             50            0          0                                                                                                                                                         13 record(s) quarantined; see rejected_records for reasons.
+    RUN_BATCH_01_RERUN_20261224_061859_9BCEA0     BATCH_01_RERUN partial_success                50               37                  13                 0                 37             50            0          0                                                                                                                                                         13 record(s) quarantined; see rejected_records for reasons.
+          RUN_BATCH_02_20261224_061859_C284CC           BATCH_02 partial_success                35               32                   3                22                 10             35            0          0                                                                                                                                                          3 record(s) quarantined; see rejected_records for reasons.
+ RUN_INC01_MISSING_COL_20261224_061859_5C0A12  INC01_MISSING_COL          failed                 0                0                   0                 0                  0              0            0          0 SchemaValidationError: [sales_orders] Schema error (INC-01): missing required column(s): ['discount']. Found columns: ['order_id', 'order_date', 'customer_id', 'product_id', 'quantity', 'unit_price', 'store_id']
+  RUN_INC09_EMPTY_FILE_20261224_061859_E074E4   INC09_EMPTY_FILE          failed                 0                0                   0                 0                  0              0            0          0                                                                 EmptyInputError: [sales_orders] Header-only or empty CSV (0 data rows): /home/antigravity/team-c-novamart-etl-day04/data/raw/sales_orders_empty.csv
+RUN_INC06_PARTIAL_LOAD_20261224_061859_EA3D51 INC06_PARTIAL_LOAD          failed                35               32                   3                 0                  0             35            0         32                                PartialLoadSimulatedError: INC-06 simulated partial load failure after staging 10 of 32 row(s). Run with --recover-staging or re-run the batch to recover safely without duplicates.

@@ -1,0 +1,7 @@
+check_name,issue_count,status
+Valid Customer/Product/Store References,0,PASS
+Non-Negative Order Totals & Accurate net_sales Formula,0,PASS
+Positive Quantities & Unit Prices,0,PASS
+No Duplicate order_id Values in Target sales,0,PASS
+No Inactive Products Loaded Silently,0,PASS
+No Uncommitted Leftover Rows in stg_sales,0,PASS

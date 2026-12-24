@@ -1,0 +1,7 @@
+run_id,batch_name,run_status,source_row_count,valid_row_count,rejected_row_count,loaded_row_count,skipped_row_count,checked_total,source_diff,load_diff,error_details
+RUN_BATCH_01_20261224_061858_68342B,BATCH_01,partial_success,50,37,13,37,0,50,0,0,13 record(s) quarantined; see rejected_records for reasons.
+RUN_BATCH_01_RERUN_20261224_061859_9BCEA0,BATCH_01_RERUN,partial_success,50,37,13,0,37,50,0,0,13 record(s) quarantined; see rejected_records for reasons.
+RUN_BATCH_02_20261224_061859_C284CC,BATCH_02,partial_success,35,32,3,22,10,35,0,0,3 record(s) quarantined; see rejected_records for reasons.
+RUN_INC01_MISSING_COL_20261224_061859_5C0A12,INC01_MISSING_COL,failed,0,0,0,0,0,0,0,0,"SchemaValidationError: [sales_orders] Schema error (INC-01): missing required column(s): ['discount']. Found columns: ['order_id', 'order_date', 'customer_id', 'product_id', 'quantity', 'unit_price', 'store_id']"
+RUN_INC09_EMPTY_FILE_20261224_061859_E074E4,INC09_EMPTY_FILE,failed,0,0,0,0,0,0,0,0,EmptyInputError: [sales_orders] Header-only or empty CSV (0 data rows): /home/antigravity/team-c-novamart-etl-day04/data/raw/sales_orders_empty.csv
+RUN_INC06_PARTIAL_LOAD_20261224_061859_EA3D51,INC06_PARTIAL_LOAD,failed,35,32,3,0,0,35,0,32,PartialLoadSimulatedError: INC-06 simulated partial load failure after staging 10 of 32 row(s). Run with --recover-staging or re-run the batch to recover safely without duplicates.
