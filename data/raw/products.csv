@@ -1,0 +1,36 @@
+product_id,product_name,category,standard_price,active_flag
+PROD001,Wireless Mouse,Electronics,799.00,1
+PROD002,Bluetooth Headphones,electronics ,2499.00,1
+PROD003,USB-C Fast Charger,ELECTRONICS,1199.00,1
+PROD004,Smart Fitness Band,Electronics,2999.00,1
+PROD005,Portable SSD 1TB, electronics,6499.00,1
+PROD006,Mechanical Keyboard,Electronics,3499.00,1
+PROD007,Cotton Crew T-Shirt,Apparel,599.00,1
+PROD008,Slim Fit Jeans,apparel ,1899.00,1
+PROD009,Running Shoes,Footwear,3299.00,1
+PROD010,Leather Sneakers, footwear,2799.00,1
+PROD011,Casual Hoodie,APPAREL,1499.00,1
+PROD012,Formal Shirt,Apparel,1299.00,1
+PROD013,Stainless Steel Bottle,Home & Kitchen,699.00,1
+PROD014,Non-Stick Frying Pan,home & kitchen ,1299.00,1
+PROD015,Electric Kettle 1.5L,HOME & KITCHEN,1499.00,1
+PROD016,Mixer Grinder 750W,Home & Kitchen,3699.00,1
+PROD017,Ceramic Coffee Mug,Home & Kitchen,349.00,1
+PROD018,LED Desk Lamp,Home & Kitchen,999.00,1
+PROD019,Organic Green Tea,Grocery,299.00,1
+PROD020,Cold Pressed Olive Oil,grocery ,899.00,1
+PROD021,Almond Pack 500g,GROCERY,549.00,1
+PROD022,Dark Chocolate Bar,Grocery,199.00,1
+PROD023,Basmati Rice 5kg,Grocery,649.00,1
+PROD024,Vitamin C Serum,Beauty,799.00,1
+PROD025,Moisturizing Cream,beauty ,499.00,1
+PROD026,Herbal Shampoo 400ml,BEAUTY,399.00,1
+PROD027,Yoga Mat 6mm,Sports,899.00,1
+PROD028,Badminton Racket,sports ,1599.00,1
+PROD029,Dumbbell Set 10kg,SPORTS,2199.00,1
+PROD030,Travel Backpack 30L,Accessories,1799.00,1
+PROD031,Polarized Sunglasses,accessories ,1199.00,1
+PROD032,Leather Wallet,ACCESSORIES,899.00,1
+PROD033,Legacy Wired Earphones,Electronics,399.00,0
+PROD034,Discontinued Analog Watch,Accessories,1999.00,0
+PROD035,Old Gen Power Bank 5000mAh,Electronics,799.00,0

@@ -1,0 +1,41 @@
+customer_id,customer_name,email,city,registration_date
+CUST001,Aarav Sharma,aarav.sharma1@example.com,Bengaluru,2024-01-28
+CUST002,Ananya Patel,ananya.patel2@example.com, bengaluru ,2024-02-15
+CUST003,Rohan Reddy,rohan.reddy3@example.com,BENGALURU,2024-03-04
+CUST004,Priya Nair,priya.nair4@example.com,Mumbai,2024-03-22
+CUST005,Vikram Iyer,vikram.iyer5@example.com,mumbai ,2024-04-09
+CUST006,  Sneha Verma ,sneha.verma6@example.com,MUMBAI,2024-04-27
+CUST007,Karthik Deshmukh,karthik.deshmukh7@example.com,Hyderabad,2024-05-15
+CUST008,Divya Kulkarni,divya.kulkarni8@example.com, hyderabad,2024-06-02
+CUST009,Arjun Joshi,arjun.joshi9@example.com,Delhi,2024-06-20
+CUST010,Meera Rao,meera.rao10@example.com,DELHI ,2024-07-08
+CUST011,Siddharth Gupta,siddharth.gupta11@example.com,Chennai,2024-07-26
+CUST012,  Kavya Mehta ,kavya.mehta12@example.com,chennai,2024-08-13
+CUST013,Nikhil Bhat,nikhil.bhat13@example.com,Pune,2024-08-31
+CUST014,Pooja Menon,pooja.menon14@example.com, pune ,2024-09-18
+CUST015,Rahul Choudhary,rahul.choudhary15@example.com,Kolkata,2024-10-06
+CUST016,Isha Agarwal,isha.agarwal16@example.com,KOLKATA,2024-10-24
+CUST017,Aditya Kapoor,aditya.kapoor17@example.com,Jaipur,2024-11-11
+CUST018,  Neha Saxena ,neha.saxena18@example.com,Ahmedabad,2024-11-29
+CUST019,Varun Bansal,varun.bansal19@example.com,Kochi,2024-12-17
+CUST020,Ritu Pillai,ritu.pillai20@example.com,Indore,2025-01-04
+CUST021,Kiran Sharma,kiran.sharma21@example.com,Bengaluru,2025-01-22
+CUST022,Swati Patel,swati.patel22@example.com, bengaluru ,2025-02-09
+CUST023,Manish Reddy,manish.reddy23@example.com,BENGALURU,2025-02-27
+CUST024,  Tanvi Nair ,tanvi.nair24@example.com,Mumbai,2025-03-17
+CUST025,Deepak Iyer,deepak.iyer25@example.com,mumbai ,2025-04-04
+CUST026,Shruti Verma,shruti.verma26@example.com,MUMBAI,2025-04-22
+CUST027,Suresh Deshmukh,suresh.deshmukh27@example.com,Hyderabad,2025-05-10
+CUST028,Anjali Kulkarni,anjali.kulkarni28@example.com, hyderabad,2025-05-28
+CUST029,Gaurav Joshi,gaurav.joshi29@example.com,Delhi,2025-06-15
+CUST030,  Nandini Rao ,nandini.rao30@example.com,DELHI ,2025-07-03
+CUST031,Harsh Gupta,harsh.gupta31@example.com,Chennai,2025-07-21
+CUST032,Aishwarya Mehta,aishwarya.mehta32@example.com,chennai,2025-08-08
+CUST033,Pranav Bhat,pranav.bhat33@example.com,Pune,2025-08-26
+CUST034,Bhavna Menon,bhavna.menon34@example.com, pune ,2025-09-13
+CUST035,Yash Choudhary,yash.choudhary35@example.com,Kolkata,2025-10-01
+CUST036,  Sakshi Agarwal ,sakshi.agarwal36@example.com,KOLKATA,2025-10-19
+CUST037,Kunal Kapoor,kunal.kapoor37@example.com,Jaipur,2025-11-06
+CUST038,Rekha Saxena,rekha.saxena38@example.com,Ahmedabad,2025-11-24
+CUST039,Amit Bansal,amit.bansal39@example.com,Kochi,2025-12-12
+CUST040,Vidya Pillai,vidya.pillai40@example.com,Indore,2025-12-30

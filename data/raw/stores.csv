@@ -1,0 +1,31 @@
+store_id,store_name,city,region
+STR001,NovaMart Website,Bengaluru,Online
+STR002,NovaMart Mobile App,Bengaluru,Online
+STR003,MG Road Flagship,Bengaluru,South
+STR004,Indiranagar Express,bengaluru ,South
+STR005,Koramangala Hub,BENGALURU,South
+STR006,Whitefield Mall,Bengaluru,South
+STR007,Andheri West,Mumbai,West
+STR008,Bandra Plaza,mumbai ,West
+STR009,Thane Central,MUMBAI,West
+STR010,Powai Mart,Mumbai,West
+STR011,Hitech City,Hyderabad,South
+STR012,Banjara Hills,hyderabad,South
+STR013,Gachibowli Store,Hyderabad,South
+STR014,Connaught Place,Delhi,North
+STR015,Saket Mall, delhi ,North
+STR016,Rohini Express,Delhi,North
+STR017,T Nagar Store,Chennai,South
+STR018,Velachery Hub,CHENNAI,South
+STR019,OMR Retail,Chennai,South
+STR020,Hinjewadi Plaza,Pune,West
+STR021,Kothrud Mart,pune,West
+STR022,Park Street,Kolkata,East
+STR023,Salt Lake Store,KOLKATA,East
+STR024,Malviya Nagar,Jaipur,North
+STR025,Vaishali Store,Jaipur,North
+STR026,SG Highway,Ahmedabad,West
+STR027,Navrangpura Hub,ahmedabad ,West
+STR028,Lulu Express,Kochi,South
+STR029,Vijay Nagar,Indore,West
+STR030,Noida Sector 18,Delhi,North

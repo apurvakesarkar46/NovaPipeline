@@ -1,0 +1,26 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local secrets & overrides
+.env
+config/pipeline_config.local.json
+
+# Temporary local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs (tracked CSV audit reports live under reports/)
+*.log

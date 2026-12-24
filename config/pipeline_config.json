@@ -1,0 +1,66 @@
+{
+  "project_name": "NovaMart Automated ETL Pipeline",
+  "batch_name": "BATCH_01",
+  "paths": {
+    "sales_orders": "data/raw/sales_orders.csv",
+    "customers": "data/raw/customers.csv",
+    "products": "data/raw/products.csv",
+    "stores": "data/raw/stores.csv",
+    "processed_dir": "data/processed",
+    "rejected_dir": "data/rejected",
+    "reports_dir": "reports",
+    "screenshots_dir": "screenshots",
+    "diagrams_dir": "diagrams",
+    "sqlite_fallback_path": "data/novamart_etl_local.db"
+  },
+  "database": {
+    "engine": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "YOUR_MYSQL_PASSWORD_HERE",
+    "database": "NovaMart_ETL_DB",
+    "connect_timeout": 5
+  },
+  "validation": {
+    "required_sales_columns": [
+      "order_id",
+      "order_date",
+      "customer_id",
+      "product_id",
+      "quantity",
+      "unit_price",
+      "discount",
+      "store_id"
+    ],
+    "required_customer_columns": [
+      "customer_id",
+      "customer_name",
+      "email",
+      "city",
+      "registration_date"
+    ],
+    "required_product_columns": [
+      "product_id",
+      "product_name",
+      "category",
+      "standard_price",
+      "active_flag"
+    ],
+    "required_store_columns": [
+      "store_id",
+      "store_name",
+      "city",
+      "region"
+    ],
+    "min_valid_rate_pct": 70.0,
+    "max_rejection_rate_pct": 30.0,
+    "allow_inactive_products": false,
+    "empty_file_policy": "fail"
+  },
+  "load": {
+    "incremental": true,
+    "upsert_on_duplicate": true,
+    "batch_commit_size": 100
+  }
+}
