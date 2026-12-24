@@ -1,0 +1,38 @@
+order_id,order_date,customer_id,product_id,store_id,quantity,unit_price,discount,gross_amount,net_sales,customer_name,customer_city,product_name,category,store_name,store_city,region
+ORD1001,2026-12-18,CUST001,PROD001,STR001,4,799.0,0.0,3196.0,3196.0,Aarav Sharma,Bengaluru,Wireless Mouse,Electronics,NovaMart Website,Bengaluru,Online
+ORD1002,2026-12-19,CUST002,PROD002,STR002,1,2499.0,249.9,2499.0,2249.1,Ananya Patel,Bengaluru,Bluetooth Headphones,Electronics,NovaMart Mobile App,Bengaluru,Online
+ORD1003,2026-12-20,CUST003,PROD003,STR003,1,1199.0,59.95,1199.0,1139.05,Rohan Reddy,Bengaluru,USB-C Fast Charger,Electronics,MG Road Flagship,Bengaluru,South
+ORD1004,2026-12-21,CUST004,PROD004,STR004,1,2999.0,0.0,2999.0,2999.0,Priya Nair,Mumbai,Smart Fitness Band,Electronics,Indiranagar Express,Bengaluru,South
+ORD1005,2026-12-18,CUST005,PROD005,STR005,4,6499.0,0.0,25996.0,25996.0,Vikram Iyer,Mumbai,Portable SSD 1TB,Electronics,Koramangala Hub,Bengaluru,South
+ORD1006,2026-12-19,CUST006,PROD006,STR006,3,3499.0,1574.55,10497.0,8922.45,Sneha Verma,Mumbai,Mechanical Keyboard,Electronics,Whitefield Mall,Bengaluru,South
+ORD1007,2026-12-20,CUST007,PROD007,STR007,1,599.0,0.0,599.0,599.0,Karthik Deshmukh,Hyderabad,Cotton Crew T-Shirt,Apparel,Andheri West,Mumbai,West
+ORD1008,2026-12-21,CUST008,PROD008,STR008,1,1899.0,94.95,1899.0,1804.05,Divya Kulkarni,Hyderabad,Slim Fit Jeans,Apparel,Bandra Plaza,Mumbai,West
+ORD1009,2026-12-18,CUST009,PROD009,STR009,1,3299.0,0.0,3299.0,3299.0,Arjun Joshi,Delhi,Running Shoes,Footwear,Thane Central,Mumbai,West
+ORD1010,2026-12-19,CUST010,PROD010,STR010,3,2799.0,419.85,8397.0,7977.15,Meera Rao,Delhi,Leather Sneakers,Footwear,Powai Mart,Mumbai,West
+ORD1011,2026-12-20,CUST011,PROD011,STR011,4,1499.0,899.4,5996.0,5096.6,Siddharth Gupta,Chennai,Casual Hoodie,Apparel,Hitech City,Hyderabad,South
+ORD1012,2026-12-21,CUST012,PROD012,STR012,1,1299.0,194.85,1299.0,1104.15,Kavya Mehta,Chennai,Formal Shirt,Apparel,Banjara Hills,Hyderabad,South
+ORD1013,2026-12-18,CUST013,PROD013,STR013,3,699.0,209.7,2097.0,1887.3,Nikhil Bhat,Pune,Stainless Steel Bottle,Home & Kitchen,Gachibowli Store,Hyderabad,South
+ORD1014,2026-12-19,CUST014,PROD014,STR014,1,1299.0,64.95,1299.0,1234.05,Pooja Menon,Pune,Non-Stick Frying Pan,Home & Kitchen,Connaught Place,Delhi,North
+ORD1015,2026-12-20,CUST015,PROD015,STR015,4,1499.0,899.4,5996.0,5096.6,Rahul Choudhary,Kolkata,Electric Kettle 1.5L,Home & Kitchen,Saket Mall,Delhi,North
+ORD1016,2026-12-21,CUST016,PROD016,STR016,2,3699.0,739.8,7398.0,6658.2,Isha Agarwal,Kolkata,Mixer Grinder 750W,Home & Kitchen,Rohini Express,Delhi,North
+ORD1017,2026-12-18,CUST017,PROD017,STR017,1,349.0,17.45,349.0,331.55,Aditya Kapoor,Jaipur,Ceramic Coffee Mug,Home & Kitchen,T Nagar Store,Chennai,South
+ORD1018,2026-12-19,CUST018,PROD018,STR018,2,999.0,0.0,1998.0,1998.0,Neha Saxena,Ahmedabad,LED Desk Lamp,Home & Kitchen,Velachery Hub,Chennai,South
+ORD1019,2026-12-20,CUST019,PROD019,STR019,1,299.0,44.85,299.0,254.15,Varun Bansal,Kochi,Organic Green Tea,Grocery,OMR Retail,Chennai,South
+ORD1020,2026-12-21,CUST020,PROD020,STR020,1,899.0,89.9,899.0,809.1,Ritu Pillai,Indore,Cold Pressed Olive Oil,Grocery,Hinjewadi Plaza,Pune,West
+ORD1021,2026-12-18,CUST021,PROD021,STR021,2,549.0,109.8,1098.0,988.2,Kiran Sharma,Bengaluru,Almond Pack 500g,Grocery,Kothrud Mart,Pune,West
+ORD1022,2026-12-19,CUST022,PROD022,STR022,1,199.0,29.85,199.0,169.15,Swati Patel,Bengaluru,Dark Chocolate Bar,Grocery,Park Street,Kolkata,East
+ORD1023,2026-12-20,CUST023,PROD023,STR023,3,649.0,0.0,1947.0,1947.0,Manish Reddy,Bengaluru,Basmati Rice 5kg,Grocery,Salt Lake Store,Kolkata,East
+ORD1024,2026-12-21,CUST024,PROD024,STR024,2,799.0,0.0,1598.0,1598.0,Tanvi Nair,Mumbai,Vitamin C Serum,Beauty,Malviya Nagar,Jaipur,North
+ORD1025,2026-12-18,CUST025,PROD025,STR025,3,499.0,149.7,1497.0,1347.3,Deepak Iyer,Mumbai,Moisturizing Cream,Beauty,Vaishali Store,Jaipur,North
+ORD1026,2026-12-19,CUST026,PROD026,STR026,4,399.0,159.6,1596.0,1436.4,Shruti Verma,Mumbai,Herbal Shampoo 400ml,Beauty,SG Highway,Ahmedabad,West
+ORD1027,2026-12-20,CUST027,PROD027,STR027,3,899.0,134.85,2697.0,2562.15,Suresh Deshmukh,Hyderabad,Yoga Mat 6mm,Sports,Navrangpura Hub,Ahmedabad,West
+ORD1028,2026-12-21,CUST028,PROD028,STR028,4,1599.0,0.0,6396.0,6396.0,Anjali Kulkarni,Hyderabad,Badminton Racket,Sports,Lulu Express,Kochi,South
+ORD1029,2026-12-18,CUST029,PROD029,STR029,1,2199.0,109.95,2199.0,2089.05,Gaurav Joshi,Delhi,Dumbbell Set 10kg,Sports,Vijay Nagar,Indore,West
+ORD1030,2026-12-19,CUST030,PROD030,STR030,2,1799.0,0.0,3598.0,3598.0,Nandini Rao,Delhi,Travel Backpack 30L,Accessories,Noida Sector 18,Delhi,North
+ORD1031,2026-12-20,CUST031,PROD031,STR001,1,1199.0,0.0,1199.0,1199.0,Harsh Gupta,Chennai,Polarized Sunglasses,Accessories,NovaMart Website,Bengaluru,Online
+ORD1032,2026-12-21,CUST032,PROD032,STR002,2,899.0,179.8,1798.0,1618.2,Aishwarya Mehta,Chennai,Leather Wallet,Accessories,NovaMart Mobile App,Bengaluru,Online
+ORD1033,2026-12-18,CUST033,PROD001,STR003,2,799.0,159.8,1598.0,1438.2,Pranav Bhat,Pune,Wireless Mouse,Electronics,MG Road Flagship,Bengaluru,South
+ORD1034,2026-12-19,CUST034,PROD002,STR004,1,2499.0,249.9,2499.0,2249.1,Bhavna Menon,Pune,Bluetooth Headphones,Electronics,Indiranagar Express,Bengaluru,South
+ORD1035,2026-12-20,CUST035,PROD003,STR005,2,1199.0,119.9,2398.0,2278.1,Yash Choudhary,Kolkata,USB-C Fast Charger,Electronics,Koramangala Hub,Bengaluru,South
+ORD1036,2026-12-21,CUST036,PROD004,STR006,4,2999.0,1199.6,11996.0,10796.4,Sakshi Agarwal,Kolkata,Smart Fitness Band,Electronics,Whitefield Mall,Bengaluru,South
+ORD1037,2026-12-18,CUST037,PROD005,STR007,4,6499.0,0.0,25996.0,25996.0,Kunal Kapoor,Jaipur,Portable SSD 1TB,Electronics,Andheri West,Mumbai,West

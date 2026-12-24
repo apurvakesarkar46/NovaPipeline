@@ -1,0 +1,35 @@
+==============================================================================
+NOVAMART ETL PIPELINE - SOURCE DATA PROFILING SUMMARY (Work Order A)
+==============================================================================
+
+Dataset      : customers (customers.csv)
+Rows x Cols  : 40 x 5
+Columns      : customer_id, customer_name, email, city, registration_date
+Raw Dtypes   : customer_id:str, customer_name:str, email:str, city:str, registration_date:str
+Null/Blanks  : 0 -> {'customer_id': 0, 'customer_name': 0, 'email': 0, 'city': 0, 'registration_date': 0}
+Exact Dupes  : 0
+Sample Row   : {'customer_id': 'CUST001', 'customer_name': 'Aarav Sharma', 'email': 'aarav.sharma1@example.com', 'city': 'Bengaluru', 'registration_date': '2024-01-28'}
+
+Dataset      : products (products.csv)
+Rows x Cols  : 35 x 5
+Columns      : product_id, product_name, category, standard_price, active_flag
+Raw Dtypes   : product_id:str, product_name:str, category:str, standard_price:str, active_flag:str
+Null/Blanks  : 0 -> {'product_id': 0, 'product_name': 0, 'category': 0, 'standard_price': 0, 'active_flag': 0}
+Exact Dupes  : 0
+Sample Row   : {'product_id': 'PROD001', 'product_name': 'Wireless Mouse', 'category': 'Electronics', 'standard_price': '799.00', 'active_flag': '1'}
+
+Dataset      : stores (stores.csv)
+Rows x Cols  : 30 x 4
+Columns      : store_id, store_name, city, region
+Raw Dtypes   : store_id:str, store_name:str, city:str, region:str
+Null/Blanks  : 0 -> {'store_id': 0, 'store_name': 0, 'city': 0, 'region': 0}
+Exact Dupes  : 0
+Sample Row   : {'store_id': 'STR001', 'store_name': 'NovaMart Website', 'city': 'Bengaluru', 'region': 'Online'}
+
+Dataset      : sales_orders (sales_orders_batch2.csv)
+Rows x Cols  : 35 x 8
+Columns      : order_id, order_date, customer_id, product_id, quantity, unit_price, discount, store_id
+Raw Dtypes   : order_id:str, order_date:str, customer_id:str, product_id:str, quantity:str, unit_price:str, discount:str, store_id:str
+Null/Blanks  : 0 -> {'order_id': 0, 'order_date': 0, 'customer_id': 0, 'product_id': 0, 'quantity': 0, 'unit_price': 0, 'discount': 0, 'store_id': 0}
+Exact Dupes  : 0
+Sample Row   : {'order_id': 'ORD1001', 'order_date': '2026-12-18', 'customer_id': 'CUST001', 'product_id': 'PROD001', 'quantity': '4', 'unit_price': '799.00', 'discount': '0.00', 'store_id': 'STR001'}

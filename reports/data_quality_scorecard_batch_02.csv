@@ -1,0 +1,2 @@
+run_id,batch_name,total_rows,valid_rows,rejected_rows,duplicate_rows,missing_mandatory_values,valid_pct,created_at
+RUN_BATCH_02_20261224_061859_C284CC,BATCH_02,35,32,3,0,0,91.43,2026-12-24 06:18:59
