@@ -2,7 +2,7 @@
 
 **Team Name:** Team C  
 **GitHub Repository:** `https://github.com/apurvakesarkar46/NovaPipeline`  
-**Team Members:** Apurva Kesarkar (Lead), Anmol Janamatti, Adarsh Hajgulkar, Juved MahammadRafik Attar (Zaid), Shravan Bucche  
+**Team Members:** Apurva Kesarkar (Lead), Anmol Janamatti, Adarsh Hajgulkar, Juved MahammadRafik Attar (Zaid), Srawan Bucche  
 **Target Warehouse:** MySQL (`NovaMart_ETL_DB`) with optional offline SQLite dry-run mode (`--db-mode sqlite`)
 
 ---
