@@ -1,7 +1,7 @@
 # NovaMart Automated ETL Pipeline — Model Hackathon Day 04
 
 **Team Name:** Team C  
-**GitHub Repository:** `https://github.com/apurvakesarkar46/team-c-novamart-etl-day04`  
+**GitHub Repository:** `https://github.com/apurvakesarkar46/NovaPipeline`  
 **Team Members:** Apurva Kesarkar (Lead), Anmol Janamatti, Adarsh Hajgulkar, Juved MahammadRafik Attar (Zaid), Shravan Bucche  
 **Target Warehouse:** MySQL (`NovaMart_ETL_DB`) with optional offline SQLite dry-run mode (`--db-mode sqlite`)
 
@@ -44,7 +44,7 @@ Mermaid source: [`diagrams/novamart_etl_workflow.mmd`](diagrams/novamart_etl_wor
 ## 4. Folder Structure
 
 ```text
-team-c-novamart-etl-day04/
+NovaPipeline/
 ├── config/                    # pipeline_config.json & pipeline_config.example.json (no real passwords!)
 ├── data/
 │   ├── raw/                   # 40 customers, 35 products, 30 stores, 50 Batch1, 35 Batch2, INC-01, INC-09
