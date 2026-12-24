@@ -33,7 +33,7 @@ Mermaid source: [`diagrams/novamart_etl_workflow.mmd`](diagrams/novamart_etl_wor
 
 | Member | Zip Package | Owned Modules & Deliverables | PDF Work Orders |
 |---|---|---|---|
-| **Apurva** (Lead / Repo Owner) | `member1_apurva.zip` | JSON config (no hardcoded passwords), raw datasets (Batch 1, Batch 2, INC-01, INC-09), extraction/profiling, `main.py` orchestrator | **A, H, I**, `INC-01`, `INC-09`, `INC-10` |
+| **Apurva** (Lead) | `member1_apurva.zip` | JSON config (no hardcoded passwords), raw datasets (Batch 1, Batch 2, INC-01, INC-09), extraction/profiling, `main.py` orchestrator | **A, H, I**, `INC-01`, `INC-09`, `INC-10` |
 | **Anmol** | `member2_anmol.zip` | Business-rule validation & quarantine, standardisation & transformation, Data Quality Scorecard | **B, C, K**, `INC-02`, `INC-04`, `INC-08` |
 | **Adarsh** | `member3_adarsh.zip` | MySQL DDL (`NovaMart_ETL_DB`), `stg_sales` upsert SQL, DB connector, incremental loader, crash recovery utility, setup scripts | **D, E, G, J**, `INC-03`, `INC-05`, `INC-06` |
 | **Juved (Zaid)** | `member4_juved_zaid.zip` | Dual DB+CSV audit logger, reconciliation engine, all 10 SQL checks, automated failure-injection test suite, testing report | **F, L, M**, Sec 7 SQL, `INC-01`–`INC-10` |
