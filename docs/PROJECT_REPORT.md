@@ -1,4 +1,4 @@
-# NovaMart Automated ETL Pipeline — Project Report
+# NovaPipeline Automated ETL Pipeline Development and Troubleshooting — Project Report
 
 **Event:** Model Hackathon — Day 04 (Automated ETL Pipeline Development and Troubleshooting)  
 **Team Name:** Team C (`Apurva`, `Anmol`, `Adarsh`, `Juved (Zaid)`, `Shravan`)  
