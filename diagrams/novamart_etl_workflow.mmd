@@ -1,0 +1,10 @@
+flowchart LR
+    A["Source CSV Files\n(sales_orders, customers,\nproducts, stores)"] --> B["Extract & Profile\n(Python / Pandas)\nINC-01 & INC-09 Guards"]
+    B --> C["Validate & Quarantine\n(Business Rules)\nINC-02, INC-04, INC-08"]
+    C -->|Valid Rows| D["Transform & Standardise\n(Trim, Title Case, Join,\ngross_amount & net_sales)"]
+    C -->|Rejected Rows| Q["Quarantine Table &\nrejected_records.csv\n(with rejection_reason)"]
+    D --> E["Staging Table\n(stg_sales)\nINC-06 Safe Recovery"]
+    E -->|Idempotent Upsert\nPK: order_id| F[("MySQL Warehouse\nNovaMart_ETL_DB\n(customers, products,\nstores, sales)")]
+    F --> G["Audit & Reconcile\n(etl_run_log + CSV)\nINC-03, INC-05, INC-07, INC-10"]
+    G --> H["SQL Checks & Dashboard\n(10 Queries, Scorecard,\nCharts & Excel Tracker)"]
+    Q --> G
